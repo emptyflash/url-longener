@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 300px;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      color: #4285f4;
+      font-size: 18px;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+    .status {
+      background: #f0f0f0;
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+    .status.active {
+      background: #e8f5e8;
+      color: #2e7d32;
+    }
+    .status.inactive {
+      background: #ffebee;
+      color: #c62828;
+    }
+    .controls {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+    button {
+      flex: 1;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .btn-enable {
+      background: #4285f4;
+      color: white;
+    }
+    .btn-disable {
+      background: #f44336;
+      color: white;
+    }
+    .btn-refresh {
+      background: #ff9800;
+      color: white;
+    }
+    .info {
+      font-size: 12px;
+      color: #666;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <h1>URL Longener</h1>
+
+  <div class="status active" id="status">
+    Extension is active
+  </div>
+
+  <div class="controls">
+    <button class="btn-refresh" id="refresh">Refresh Page</button>
+    <button class="btn-disable" id="disable">Disable</button>
+  </div>
+
+  <div class="info">
+    <p><strong>How it works:</strong></p>
+    <p>This extension automatically replaces URLs on web pages with their longest possible versions for minimal usability and maximal shareholder value.</p>
+    <p>Click "Refresh Page" to apply changes to the current page.</p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
